@@ -1,0 +1,27 @@
+{
+  "id": "Shree radhe lodge",
+  "name": "Shree radhe lodge",
+  "short_name": "Shree radhe lodge",
+  "description": "Lodge management app for rent and electricity.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "ltr",
+  "theme_color": "#d34141",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
